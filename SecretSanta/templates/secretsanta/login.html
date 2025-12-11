@@ -1,0 +1,32 @@
+{% load static %}
+<html>
+<header>
+    <link rel="stylesheet" href="{% static 'main.css' %}">
+    <link rel="shortcut icon" href="{% static 'favicon.ico' %}" />
+    <script src="{% static 'main.js' %}" type="module"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=0.5">
+    <script type="module">
+        import { createFlake } from "{% static 'main.js' %}";
+
+        setInterval(createFlake, 120);
+    </script>
+</header>
+
+<body>
+    <div class="background-container">
+        <h1 class="title">✨Hello world!✨ <br> Bienvenu sur le secret santa de la famille !</h1>
+
+        <div class="container">
+            <div class="card">
+                <form class="form" action="{% url 'pioche' %}" method="post">
+                    {% csrf_token %}
+                    <input type="text" name="login" placeholder="Prénom">
+                    <input type="password" name="password" placeholder="Mot de passe" required>
+                    <input class="button" type="submit" value="Se connecter 🎅🏼" required>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,4 @@
+dupont;0
+dupond;0
+tintin;1
+capitaine-hadock;2

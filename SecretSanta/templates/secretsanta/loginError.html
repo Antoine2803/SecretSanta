@@ -1,0 +1,22 @@
+{% load static %}
+<html>
+<header>
+    <link rel="stylesheet" href="{% static 'main.css' %}">
+    <link rel="shortcut icon" href="{% static 'favicon.ico' %}" />
+    <script src="{% static 'main.js' %}" type="module"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        setInterval(createFlake, 120);
+    </script>
+</header>
+
+<body>
+    <div class="background-container">
+        <h1 class="title">Mauvais nom d'utilisateur ou mot de passe 😢</h1>
+        <div>
+            <p class="text-error">Retour à l'acceuil <a href="/SecretSanta/" class="button-back">ici</a></p>
+        </div>
+    </div>
+</body>
+
+</html>

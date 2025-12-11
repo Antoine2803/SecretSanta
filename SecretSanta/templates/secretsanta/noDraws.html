@@ -1,0 +1,24 @@
+{% load static %}
+<html>
+<header>
+    <link rel="stylesheet" href="{% static 'main.css' %}">
+    <link rel="shortcut icon" href="{% static 'favicon.ico' %}" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="{% static 'main.js' %}" type="module"></script>
+    <script type="module">
+        import { createFlake } from "{% static 'main.js' %}";
+
+        setInterval(createFlake, 120);
+    </script>
+</header>
+
+<body>
+    <div class="background-container">
+        <h1 class="title"> Il n'y a pas encore de tirage disponible contactez l'administrateur </h1>
+        <div>
+            <p class="text-error">Retour à l'acceuil <a href="/SecretSanta/" class="button-back">ici</a></p>
+        </div>
+    </div>
+</body>
+
+</html>
